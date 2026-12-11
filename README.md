@@ -129,3 +129,19 @@ I have generated a highly professional, GitHub-ready README file. It includes:
 * Placeholder sections for **Contributing** and **License** which are standard for open-source GitHub repositories. 
 
 Make sure to replace `yourusername` in the clone URL and issues link with your actual GitHub username before committing it!
+
+
+---
+
+## Validation and engineering roadmap
+
+Report held-out MAE, RMSE and R² against a baseline; disclose dataset coverage and clarify estimates are not current valuations.
+
+The items below are planned improvements, **not completed or verified results**.
+
+- [ ] Test setup in a clean environment and document exact run commands.
+- [ ] Add automated tests for core behavior and common errors.
+- [ ] Document dataset/source provenance and representative sample output.
+- [ ] Publish reproducible evaluation metrics or explain why they are not applicable.
+- [ ] Add a screenshot or demo and document limitations.
+- [ ] Keep secrets and generated artifacts out of version control.
